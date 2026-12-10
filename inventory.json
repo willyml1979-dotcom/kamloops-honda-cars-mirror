@@ -1,83 +1,85 @@
 {
   "dealership": "Kamloops Honda Cars",
-  "generated_at": "2026-11-18T17:03:57",
-  "vehicle_count": 151,
+  "generated_at": "2026-12-09T22:06:34",
+  "vehicle_count": 160,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "2015 Chevrolet Impala LT - CLAIM FREE | ONE OWNER | FWD",
-      "vin": "2G1125S31F9171592",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/056792295b15.html",
-      "year": 2015,
+      "name": "2018 Chevrolet Colorado Z71 - CLAIM FREE | DIESEL | 4X4",
+      "vin": "1GCPTDE18J1321598",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/3c2c03a4f935.html",
+      "year": 2018,
       "make": "Chevrolet",
-      "model": "Impala",
+      "model": "Colorado",
       "condition": "used",
-      "price": 14995.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Chevrolet Silverado 1500 LT - V8 | BENCH SEATS | 4X4",
-      "vin": "1GCVKREC0FZ196629",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/e944fee3cff2.html",
-      "year": 2015,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used"
-    },
-    {
-      "name": "2017 Nissan Rogue SV - REMOTE START | HEATED SEATS | AWD",
-      "vin": "5N1AT2MV7HC819686",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/e67ef367ca20.html",
-      "year": 2017,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 13895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Honda Pilot Touring - ONE OWNER | NAV | AWD",
-      "vin": "5FNYF6H96JB501498",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/f7403d560b14.html",
+      "name": "2018 Honda Civic Sedan LX - HEATED SEATS | BACKUP CAM | FWD",
+      "vin": "2HGFC2F52JH029207",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/be10ea588181.html",
       "year": 2018,
       "make": "Honda",
-      "model": "Pilot",
-      "condition": "used",
-      "price": 33795.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Honda Odyssey EX-L - REMOTE START | 3RD-ROW | FWD",
-      "vin": "5FNRL6H63KB508428",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/9a4c272c3ec6.html",
-      "year": 2019,
-      "make": "Honda",
-      "model": "Odyssey",
-      "condition": "used",
-      "price": 30795.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Hyundai Tucson Ultimate - LOW KMS | REMOTE START | AWD",
-      "vin": "KM8J3CAL6KU025532",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/e872c73ebc98.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 20995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Hyundai Tucson Preferred - CLAIM FREE | HEATED SEATS | AWD",
-      "vin": "KM8J3CA43KU058240",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/5770db3fac12.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Tucson",
+      "model": "Civic",
       "condition": "used",
       "price": 16995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Honda CR-V EX - REMOTE START | HEATED SEATS | AWD",
+      "vin": "2HKRW2H59JH102113",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/d730720df0b2.html",
+      "year": 2018,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Hyundai Elantra GL SE - ONE OWNER | SUNROOF | FWD",
+      "vin": "KMHD84LF6JU548897",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/33621442b720.html",
+      "year": 2018,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "used",
+      "price": 15995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Honda CR-V LX - CLAIM FREE | LOW KMS | AWD",
+      "vin": "2HKRW2H27KH107110",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/96662e0bfc19.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 28995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Volkswagen Atlas Execline - CLAIM FREE | COOLED SEATS | AWD",
+      "vin": "1V2TR2CA8KC512835",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/f054aa96dd0c.html",
+      "year": 2019,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "used",
+      "price": 26495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Honda Ridgeline Touring - REMOTE START | NAV | AWD",
+      "vin": "5FPYK3F71LB500622",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/bbe880003df6.html",
+      "year": 2020,
+      "make": "Honda",
+      "model": "Ridgeline",
+      "condition": "used",
+      "price": 38995.0,
       "price_currency": "CAD"
     },
     {
@@ -88,7 +90,7 @@
       "make": "Hyundai",
       "model": "Santa Fe",
       "condition": "used",
-      "price": 21995.0,
+      "price": 21495.0,
       "price_currency": "CAD"
     },
     {
@@ -99,7 +101,18 @@
       "make": "Jeep",
       "model": "Gladiator",
       "condition": "used",
-      "price": 31995.0,
+      "price": 31795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Kia Sportage EX - SUNROOF | HEATED STEERING WHEEL | AWD",
+      "vin": "KNDPNCAC9L7820423",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/c69bda0b8d7b.html",
+      "year": 2020,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 16995.0,
       "price_currency": "CAD"
     },
     {
@@ -110,7 +123,7 @@
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "used",
-      "price": 26487.0,
+      "price": 24950.0,
       "price_currency": "CAD"
     },
     {
@@ -121,73 +134,40 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 33995.0,
+      "price": 33795.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Honda Civic Sedan LX - HEATED SEATS | BACKUP CAM | FWD",
-      "vin": "2HGFC2F52MH002643",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/27fcffe2ae97.html",
+      "name": "2021 Honda CR-V Touring - CLAIM FREE | REMOTE START | AWD",
+      "vin": "2HKRW2H90MH223166",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/54a06428db49.html",
       "year": 2021,
       "make": "Honda",
-      "model": "Civic",
+      "model": "CR-V",
       "condition": "used",
-      "price": 22495.0,
+      "price": 30995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Kia Seltos EX - CLAIM FREE | REMOTE START | AWD",
-      "vin": "KNDERCAA6M7087050",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/dc9aeb344b09.html",
+      "name": "2021 Mercedes-Benz GLB GLB 250 - REMOTE START | HEATED SEATS | AWD",
+      "vin": "W1N4M4HB6MW125096",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/c18158f7963d.html",
       "year": 2021,
-      "make": "Kia",
-      "model": "Seltos",
+      "make": "Mercedes-Benz",
+      "model": "GLB",
       "condition": "used",
-      "price": 18895.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chrysler Pacifica Touring L - LOW KMS | REMOTE START | FWD",
-      "vin": "2C4RC1BG4NR195533",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/037f73f57b09.html",
-      "year": 2022,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "used",
-      "price": 25995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Honda Passport Touring - CLAIM FREE | ONE OWNER | AWD",
-      "vin": "5FNYF8H90NB501207",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/7172eff5ed5b.html",
-      "year": 2022,
-      "make": "Honda",
-      "model": "Passport",
-      "condition": "used",
-      "price": 33995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Nissan Pathfinder SL - LOW KMS | 3RD-ROW | 4WD",
-      "vin": "5N1DR3CE8NC240155",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/6e02fd3af4b2.html",
-      "year": 2022,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 36895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Nissan Rogue Platinum - REMOTE START | NAV | AWD",
-      "vin": "JN8BT3DDXNW273597",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/e0e4b567f824.html",
-      "year": 2022,
+      "name": "2021 Nissan Rogue S - CLAIM FREE | ONE OWNER | AWD",
+      "vin": "5N1AT3AB4MC837055",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/7281d6834c4e.html",
+      "year": 2021,
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 26395.0,
+      "price": 23995.0,
       "price_currency": "CAD"
     },
     {
@@ -218,18 +198,18 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 35995.0,
+      "price": 35795.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Dodge Durango R-T - CLAIM FREE | ONE OWNER | AWD",
-      "vin": "1C4SDJCT2PC677312",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/aebafdbb1102.html",
+      "name": "2023 Chevrolet Tahoe Z71 - CLAIM FREE | REMOTE START | 4X4",
+      "vin": "1GNSKPKDXPR330172",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/4ac7aa9e90dd.html",
       "year": 2023,
-      "make": "Dodge",
-      "model": "Durango",
+      "make": "Chevrolet",
+      "model": "Tahoe",
       "condition": "used",
-      "price": 38995.0,
+      "price": 78995.0,
       "price_currency": "CAD"
     },
     {
@@ -251,18 +231,7 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 36695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Honda CR-V EX-L - CLAIM FREE | ONE OWNER | AWD",
-      "vin": "2HKRS4H74PH106474",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/00f92d123f49.html",
-      "year": 2023,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 34595.0,
+      "price": 36496.0,
       "price_currency": "CAD"
     },
     {
@@ -277,6 +246,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Honda Ridgeline EX-L - CLAIM FREE | ONE OWNER | AWD",
+      "vin": "5FPYK3F51PB501354",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/d2e190fcbdca.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "Ridgeline",
+      "condition": "used",
+      "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Rogue SV Moonroof - REMOTE START | SUNROOF | AWD",
+      "vin": "JN8BT3BB2PW196079",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/069968e848fa.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Toyota GR Corolla Circuit Edition - CLAIM FREE | ONE OWNER | MANUAL",
       "vin": "JTNABAAE9PA004000",
       "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/71ea5ae9f152.html",
@@ -288,17 +279,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota RAV4 LE - HEATED SEATS | BACKUP CAM | AWD",
-      "vin": "2T3B1RFV4PC352275",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/e2b5a25c54bf.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 31595.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Acura RDX PlatinumEliteA-Spec-CLAIM FREE| REMOTE START | AWD",
       "vin": "5J8TC2H87RL800320",
       "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/99f8c5f81464.html",
@@ -306,7 +286,7 @@
       "make": "Acura",
       "model": "RDX",
       "condition": "used",
-      "price": 49888.0,
+      "price": 49695.0,
       "price_currency": "CAD"
     },
     {
@@ -321,14 +301,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 GMC Canyon Elevation -TOWING | SMART DEVICE INTEGRATION | 4X4",
-      "vin": "1GTP6BEK7R1150844",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/3b2445e4b51f.html",
+      "name": "2024 Chrysler Pacifica Touring-L - REMOTE START | HEATED SEATS | FWD",
+      "vin": "2C4RC1BG6RR130026",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/9ed81e681e09.html",
       "year": 2024,
-      "make": "GMC",
-      "model": "Canyon",
+      "make": "Chrysler",
+      "model": "Pacifica",
       "condition": "used",
-      "price": 44995.0,
+      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
@@ -354,6 +334,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Honda CR-V Hybrid Touring - REMOTE START | NAV | AWD",
+      "vin": "2HKRS6H92RH210459",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/6b8c62f006e4.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 36595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Hyundai Kona Preferred - REMOTE START | HEATED STEERING WHEEL | AWD",
       "vin": "KM8HBCAB5RU127911",
       "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/b1368256c0cb.html",
@@ -363,25 +354,14 @@
       "condition": "used"
     },
     {
-      "name": "2024 Mazda Mazda3 Sedan GT w/Turbo - REMOTE START | NAV | AWD",
-      "vin": "JM1BPBDY0R1658148",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/5f4bcae6a858.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "used",
-      "price": 24895.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Mitsubishi RVR SE - HEATED SEATS | BACKUP CAM | 4X4",
-      "vin": "JA4AJVAW8RU608477",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/0a8129594c40.html",
+      "vin": "JA4AJVAW2RU608328",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/30ebe7657aa1.html",
       "year": 2024,
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "used",
-      "price": 22694.0,
+      "price": 21995.0,
       "price_currency": "CAD"
     },
     {
@@ -392,7 +372,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 24595.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -498,7 +478,7 @@
       "make": "Acura",
       "model": "Integra",
       "condition": "used",
-      "price": 38689.0,
+      "price": 37995.0,
       "price_currency": "CAD"
     },
     {
@@ -509,7 +489,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 44887.0,
+      "price": 43994.0,
       "price_currency": "CAD"
     },
     {
@@ -542,7 +522,7 @@
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "used",
-      "price": 28595.0,
+      "price": 27987.0,
       "price_currency": "CAD"
     },
     {
@@ -553,7 +533,62 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 44994.0,
+      "price": 43589.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Honda CR-V Hybrid Touring - CLAIM FREE | ONE OWNER | AWD",
+      "vin": "2HKRS6H93SH206734",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/16973296d7d9.html",
+      "year": 2025,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 44995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Honda CR-V LX - CLAIM FREE | ONE OWNER | AWD",
+      "vin": "2HKRS4H24SH118587",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/84d4afec9011.html",
+      "year": 2025,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Honda Odyssey Sport - LOW KMS | REMOTE START | FWD",
+      "vin": "5FNRL6H49SB503569",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/7a237fbb23ef.html",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used",
+      "price": 42995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Honda Ridgeline TrailSport - ONE OWNER | REMOTE START | AWD",
+      "vin": "5FPYK3F66SB500220",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/efbbcb07e38c.html",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Ridgeline",
+      "condition": "used",
+      "price": 53495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Santa Fe XRT - REMOTE START | 3RD-ROW | AWD",
+      "vin": "5NMP3DGL4SH112087",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/64c033cdad7e.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "condition": "used",
+      "price": 39995.0,
       "price_currency": "CAD"
     },
     {
@@ -621,13 +656,48 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Nissan Frontier PRO-4X - CLAIM FREE | ONE OWNER | 4x4",
+      "vin": "1N6ED1EK5SN636989",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/3aa69ccb9315.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Frontier",
+      "condition": "used",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Nissan Kicks Play SV - REMOTE START | HEATED STEERING WHEEL | FWD",
-      "vin": "3N1CP5CV9SL476558",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/aa955a80bcae.html",
+      "vin": "3N1CP5CV0SL480157",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/1f5d376d8a26.html",
       "year": 2025,
       "make": "Nissan",
       "model": "Kicks",
-      "condition": "used"
+      "condition": "used",
+      "price": 19995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Nissan Rogue S - REMOTE START | HEATED SEATS | AWD",
+      "vin": "JN8BT3AB6SW173866",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/a1249a09bef3.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 25995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota RAV4 LE - HEATED SEATS | SMART DEVICE INTEGRATION | AWD",
+      "vin": "2T3B1RFV1SW517030",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/cc8b17ba16fb.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 35995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2025 Toyota Sienna XLE - REMOTE START | SUNROOF | FWD",
@@ -672,6 +742,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Chevrolet Trailblazer RS - CLAIM FREE | ONE OWNER | AWD",
+      "vin": "KL79MUSL5TB058007",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/21ebbfe2d0b1.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford Bronco Sport Outer Banks - REMOTE START | HEATED SEATS | 4X4",
+      "vin": "3FMCR9CN2TRE15724",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/5689e0f17f88.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "used",
+      "price": 34495.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Honda CR-V Hybrid Touring - CLAIM FREE | ONE OWNER | AWD",
       "vin": "2HKRS6H9XTH227257",
       "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/514f203d0d3d.html",
@@ -683,14 +775,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Passport TrailSport - CLAIM FREE | ONE OWNER | AWD",
-      "vin": "5FNYF9H59TB502291",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/cc72c6092115.html",
+      "name": "2026 Honda CR-V Hybrid EX-L - CLAIM FREE | LOW KMS | ONE OWNER",
+      "vin": "2HKRS6H70TH232563",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/96e90c637302.html",
+      "year": 2026,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 47795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Honda Passport TrailSport Touring - CLAIM FREE | REMOTE START | AWD",
+      "vin": "5FNYF9H89TB500177",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/6ae07bfbf69b.html",
       "year": 2026,
       "make": "Honda",
       "model": "Passport",
       "condition": "used",
-      "price": 60595.0,
+      "price": 58995.0,
       "price_currency": "CAD"
     },
     {
@@ -910,18 +1013,18 @@
       "make": "Hyundai",
       "model": "Palisade",
       "condition": "used",
-      "price": 50895.0,
+      "price": 49495.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Preferred - REMOTE START | HEATED SEATS | AWD",
-      "vin": "KM8JBCDE1TU451856",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/d3b3b8fa5336.html",
+      "name": "2026 Hyundai Venue Preferred - REMOTE START | HEATED SEATS | FWD",
+      "vin": "KMHRC8A3XTU430259",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/a676cf7b9e18.html",
       "year": 2026,
       "make": "Hyundai",
-      "model": "Tucson",
+      "model": "Venue",
       "condition": "used",
-      "price": 31595.0,
+      "price": 21995.0,
       "price_currency": "CAD"
     },
     {
@@ -932,7 +1035,18 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 44897.0,
+      "price": 43897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander SE - CLAIM FREE | ONE OWNER | AWD",
+      "vin": "JA4J4VAB5TZ604286",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/524cb0ef80ff.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "used",
+      "price": 34795.0,
       "price_currency": "CAD"
     },
     {
@@ -944,17 +1058,6 @@
       "model": "Kicks",
       "condition": "used",
       "price": 27775.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Golf GTI GTI - NAV | HEATED SEATS | FWD",
-      "vin": "WVWSE7CD9TW191601",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/0c7c98f3f54c.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "condition": "used",
-      "price": 37795.0,
       "price_currency": "CAD"
     },
     {
