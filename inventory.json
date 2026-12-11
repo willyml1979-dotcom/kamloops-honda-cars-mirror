@@ -1,7 +1,7 @@
 {
   "dealership": "Kamloops Honda Cars",
-  "generated_at": "2026-12-10T08:57:14",
-  "vehicle_count": 145,
+  "generated_at": "2026-12-10T22:42:14",
+  "vehicle_count": 148,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -59,6 +59,15 @@
       "condition": "used",
       "price": 28995.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Honda Pilot Black Edition",
+      "vin": "5FNYF6H03KB500117",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/60189fdba9ec.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "Pilot",
+      "condition": "used"
     },
     {
       "name": "2019 Volkswagen Atlas Execline - CLAIM FREE | COOLED SEATS | AWD",
@@ -242,7 +251,7 @@
       "make": "Honda",
       "model": "Ridgeline",
       "condition": "used",
-      "price": 42495.0,
+      "price": 41631.0,
       "price_currency": "CAD"
     },
     {
@@ -275,7 +284,7 @@
       "make": "Toyota",
       "model": "GR Corolla",
       "condition": "used",
-      "price": 43895.0,
+      "price": 40995.0,
       "price_currency": "CAD"
     },
     {
@@ -287,17 +296,6 @@
       "model": "RDX",
       "condition": "used",
       "price": 49695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Cadillac XT4 AWD  Premium Luxury - CLAIM FREE | ONE OWNER | AWD",
-      "vin": "1GYFZDR47RF112425",
-      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/20511622781d.html",
-      "year": 2024,
-      "make": "Cadillac",
-      "model": "XT4",
-      "condition": "used",
-      "price": 43695.0,
       "price_currency": "CAD"
     },
     {
@@ -345,12 +343,30 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Honda Odyssey Touring - CLAIM FREE | ONE OWNER | FWD",
+      "vin": "5FNRL6H8XRB503819",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/06bb890eb58d.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used"
+    },
+    {
       "name": "2024 Hyundai Kona Preferred - REMOTE START | HEATED STEERING WHEEL | AWD",
       "vin": "KM8HBCAB5RU127911",
       "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/b1368256c0cb.html",
       "year": 2024,
       "make": "Hyundai",
       "model": "Kona",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Mazda Mazda3 Sedan GT Turbo",
+      "vin": "JM1BPBDYXR1658142",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/6e9c0fc1de1d.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "Mazda3",
       "condition": "used"
     },
     {
@@ -630,7 +646,7 @@
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "used",
-      "price": 38989.0,
+      "price": 37776.0,
       "price_currency": "CAD"
     },
     {
@@ -771,7 +787,7 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 51495.0,
+      "price": 51295.0,
       "price_currency": "CAD"
     },
     {
@@ -894,6 +910,15 @@
       "condition": "used",
       "price": 49495.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Preferred",
+      "vin": "KM8JBCDE0TU453114",
+      "url": "https://willyml1979-dotcom.github.io/kamloops-honda-cars-mirror/used/eb9c8d05d9a6.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used"
     },
     {
       "name": "2026 Hyundai Venue Preferred - REMOTE START | HEATED SEATS | FWD",
